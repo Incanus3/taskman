@@ -42,6 +42,7 @@ npm-debug.log
 
 # AI
 .codex
+.claude
 .augment
 .superpowers/
 
